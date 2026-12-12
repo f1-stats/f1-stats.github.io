@@ -47,9 +47,9 @@
               "name": "Mercedes",
               "nationality": "German"
             },
-            "Q1": "",
-            "Q2": "",
-            "Q3": ""
+            "Q1": "1:22.557",
+            "Q2": "1:22.079",
+            "Q3": "1:21.695"
           },
           {
             "number": "12",
@@ -70,9 +70,9 @@
               "name": "Mercedes",
               "nationality": "German"
             },
-            "Q1": "",
-            "Q2": "",
-            "Q3": ""
+            "Q1": "1:22.708",
+            "Q2": "1:22.373",
+            "Q3": "1:21.823"
           },
           {
             "number": "1",
@@ -93,9 +93,9 @@
               "name": "McLaren",
               "nationality": "British"
             },
-            "Q1": "",
-            "Q2": "",
-            "Q3": ""
+            "Q1": "1:22.993",
+            "Q2": "1:22.540",
+            "Q3": "1:22.175"
           },
           {
             "number": "81",
@@ -116,9 +116,9 @@
               "name": "McLaren",
               "nationality": "British"
             },
-            "Q1": "",
-            "Q2": "",
-            "Q3": ""
+            "Q1": "1:23.165",
+            "Q2": "1:22.615",
+            "Q3": "1:22.245"
           },
           {
             "number": "6",
@@ -139,9 +139,9 @@
               "name": "Red Bull",
               "nationality": "Austrian"
             },
-            "Q1": "",
-            "Q2": "",
-            "Q3": ""
+            "Q1": "1:22.858",
+            "Q2": "1:22.344",
+            "Q3": "1:22.291"
           },
           {
             "number": "3",
@@ -162,9 +162,9 @@
               "name": "Red Bull",
               "nationality": "Austrian"
             },
-            "Q1": "",
-            "Q2": "",
-            "Q3": ""
+            "Q1": "1:22.833",
+            "Q2": "1:22.435",
+            "Q3": "1:22.332"
           },
           {
             "number": "16",
@@ -185,9 +185,9 @@
               "name": "Ferrari",
               "nationality": "Italian"
             },
-            "Q1": "",
-            "Q2": "",
-            "Q3": ""
+            "Q1": "1:23.369",
+            "Q2": "1:23.005",
+            "Q3": "1:22.955"
           },
           {
             "number": "41",
@@ -208,9 +208,9 @@
               "name": "RB F1 Team",
               "nationality": "Italian"
             },
-            "Q1": "",
-            "Q2": "",
-            "Q3": ""
+            "Q1": "1:23.438",
+            "Q2": "1:23.071",
+            "Q3": "1:23.032"
           },
           {
             "number": "44",
@@ -231,9 +231,9 @@
               "name": "Ferrari",
               "nationality": "Italian"
             },
-            "Q1": "",
-            "Q2": "",
-            "Q3": ""
+            "Q1": "1:23.550",
+            "Q2": "1:23.118",
+            "Q3": "1:23.108"
           },
           {
             "number": "30",
@@ -254,9 +254,9 @@
               "name": "RB F1 Team",
               "nationality": "Italian"
             },
-            "Q1": "",
-            "Q2": "",
-            "Q3": ""
+            "Q1": "1:24.100",
+            "Q2": "1:23.127",
+            "Q3": "1:23.134"
           },
           {
             "number": "87",
@@ -277,8 +277,8 @@
               "name": "Haas F1 Team",
               "nationality": "American"
             },
-            "Q1": "",
-            "Q2": ""
+            "Q1": "1:23.819",
+            "Q2": "1:23.367"
           },
           {
             "number": "10",
@@ -299,8 +299,8 @@
               "name": "Alpine F1 Team",
               "nationality": "French"
             },
-            "Q1": "",
-            "Q2": ""
+            "Q1": "1:23.675",
+            "Q2": "1:23.568"
           },
           {
             "number": "5",
@@ -321,8 +321,8 @@
               "name": "Audi",
               "nationality": "German"
             },
-            "Q1": "",
-            "Q2": ""
+            "Q1": "1:23.985",
+            "Q2": "1:23.654"
           },
           {
             "number": "43",
@@ -343,8 +343,8 @@
               "name": "Alpine F1 Team",
               "nationality": "French"
             },
-            "Q1": "",
-            "Q2": ""
+            "Q1": "1:24.274",
+            "Q2": "1:23.659"
           },
           {
             "number": "51",
@@ -365,8 +365,8 @@
               "name": "Haas F1 Team",
               "nationality": "American"
             },
-            "Q1": "",
-            "Q2": ""
+            "Q1": "1:24.026",
+            "Q2": "1:23.863"
           },
           {
             "number": "27",
@@ -387,8 +387,8 @@
               "name": "Audi",
               "nationality": "German"
             },
-            "Q1": "",
-            "Q2": ""
+            "Q1": "1:23.867",
+            "Q2": "1:23.899"
           },
           {
             "number": "55",
@@ -409,7 +409,7 @@
               "name": "Williams",
               "nationality": "British"
             },
-            "Q1": ""
+            "Q1": "1:24.370"
           },
           {
             "number": "23",
@@ -430,7 +430,7 @@
               "name": "Williams",
               "nationality": "British"
             },
-            "Q1": ""
+            "Q1": "1:24.552"
           },
           {
             "number": "14",
@@ -451,7 +451,7 @@
               "name": "Aston Martin",
               "nationality": "British"
             },
-            "Q1": ""
+            "Q1": "1:24.710"
           },
           {
             "number": "18",
@@ -472,7 +472,7 @@
               "name": "Aston Martin",
               "nationality": "British"
             },
-            "Q1": ""
+            "Q1": "1:25.250"
           },
           {
             "number": "77",
@@ -493,7 +493,7 @@
               "name": "Cadillac F1 Team",
               "nationality": "American"
             },
-            "Q1": ""
+            "Q1": "1:25.363"
           },
           {
             "number": "11",
@@ -514,7 +514,7 @@
               "name": "Cadillac F1 Team",
               "nationality": "American"
             },
-            "Q1": ""
+            "Q1": "1:25.799"
           }
         ]
       }
